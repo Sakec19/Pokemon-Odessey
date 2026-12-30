@@ -1,0 +1,6 @@
+{
+  "name": "PokéBros Odyssey",
+  "description": "A modern side-scrolling platformer featuring 32 classic levels across 8 worlds with swappable Pokémon, anime-inspired evolutions, timed Mega Evolutions, and 8 Pokémon bosses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
